@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: customer-churn-uplift-modeler
+message: "Causal uplift modeling on 600k customers: S/T/X-learner comparison with Qini and policy-value metrics."
+authors: [{family-names: "Rangineni", given-names: "Vineetha"}]
+date-released: "2025-05-19"
+version: "0.6.0"
+license: "MIT"
+url: "https://github.com/Vineetha16062001/customer-churn-uplift-modeler"
